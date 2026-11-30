@@ -18,7 +18,7 @@
 .bbar .bf svg { color: var(--olivo); }
 .bbar .btn { font-family: var(--f-body); }
 .btn { font-family: var(--f-body); font-size: .8125rem; }
-.btn svg { width: 14px; height: 14px; }
+.btn svg { width: 16px; height: 16px; }
 
 /* booking page */
 .flow h1 { font: 400 clamp(2rem, 3.4vw, 2.75rem)/1.15 var(--f-head); }

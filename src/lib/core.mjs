@@ -81,7 +81,7 @@ function bookingBar(site, L, { room, price, id = '', watch = true } = {}) {
 <button type="button" class="bf" data-field="in">${ICON.cal}<span><small>${t.arrival}</small><b>—</b></span><span class="sr">, ${t.changeDates}</span></button>
 <button type="button" class="bf" data-field="out">${ICON.cal}<span><small>${t.departure}</small><b>—</b></span><span class="sr">, ${t.changeDates}</span></button>
 <label class="bf">${ICON.users}<span style="flex:1"><small>${t.guestsLabel}</small><select name="guests">${[1, 2, 3, 4].map(n => `<option value="${n}"${n === 2 ? ' selected' : ''}>${n} ${n === 1 ? UI[L].guest : UI[L].guests}</option>`).join('')}</select></span></label>
-<button class="btn btn-primary" type="submit"><span>${t.checkAvail}</span><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6" stroke="currentColor" stroke-width="1.2" fill="none"/></svg></button></form>`;
+<button class="btn btn-primary" type="submit"><span>${t.checkAvail}</span><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" /></svg></button></form>`;
 }
 
 function stickyBar(site, L, { label, value, cta }) {
