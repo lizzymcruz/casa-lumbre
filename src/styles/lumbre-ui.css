@@ -56,3 +56,5 @@ html.a-font, html.a-font body, html.a-font .h2, html.a-font .h3, html.a-font .di
 
 /* nothing may push the page sideways (zooming hero photo, parallax words) */
 body { overflow-x: clip; }
+.bbar .btn svg { transition: transform .3s var(--ease); }
+.bbar .btn:hover svg { transform: translate(2px, -2px); }
