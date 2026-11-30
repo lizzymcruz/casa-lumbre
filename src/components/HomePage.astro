@@ -137,14 +137,14 @@ const desc = lang === 'es' ? 'Una casa del siglo XIX con doce habitaciones, pati
   .hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: zoom 18s var(--ease) both; }
   @keyframes zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
   @media (prefers-reduced-motion: reduce) { .hero__img { animation: none; } }
-  .hero__scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgb(43 38 34 / .55) 0%, rgb(43 38 34 / .25) 30%, rgb(43 38 34 / .35) 60%, rgb(43 38 34 / .6) 100%), rgb(43 38 34 / .12); }
+  .hero__scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgb(43 38 34 / .72) 0%, rgb(43 38 34 / .45) 14%, rgb(43 38 34 / .25) 30%, rgb(43 38 34 / .35) 60%, rgb(43 38 34 / .6) 100%), rgb(43 38 34 / .12); }
   .hero__content { position: relative; text-align: center; padding-inline: 1.5rem; }
   .hero__wm { width: clamp(320px, 48vw, 690px); margin: 0 auto; }
-  .hero__sub { color: var(--text-inverse); margin-top: 1rem; }
+  .hero__sub { color: var(--text-inverse); margin-top: 1rem; font-size: 1rem; }
   .bar-in { animation: fadeUp .9s .5s var(--ease) both; }
   @media (prefers-reduced-motion: reduce) { .bar-in { animation: none; } }
   .hero__bar { position: absolute; left: 0; right: 0; bottom: 2.5rem; z-index: 2; color: var(--text); }
-  .hero__sub { padding-left: .45em; }
+  
 
   /* intro collage */
   .intro { padding-top: clamp(4rem, 9vw, 8rem); overflow: hidden; }

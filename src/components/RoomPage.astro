@@ -174,7 +174,7 @@ const cols = [room.amenities[lang].slice(0, half), room.amenities[lang].slice(ha
 
   .card { position: sticky; top: 7rem; background: var(--bg-panel); }
   .card__in { display: grid; gap: 1.1rem; padding: 2rem; }
-  .card__badge { justify-self: start; background: var(--bg-page); font: 400 .75rem/1.4 var(--f-sans); letter-spacing: .08em; text-transform: lowercase; padding: .45rem .85rem; border-radius: 999px; }
+  .card__badge { justify-self: start; background: var(--bg-page); font: 400 .75rem/1.4 var(--f-sans); letter-spacing: .04em; text-transform: lowercase; padding: .45rem .85rem; border-radius: 999px; }
   .card :global(.bbar) { grid-template-columns: repeat(2, minmax(0, 1fr)); box-shadow: none; background: var(--bg-page); }
   .card :global(.bbar .bf) { border-bottom: 1px solid var(--border); }
   .card :global(.bbar .bf:nth-child(2)) { border-right: 0; }
@@ -198,7 +198,7 @@ const cols = [room.amenities[lang].slice(0, half), room.amenities[lang].slice(ha
     .top { padding-top: 2rem; padding-bottom: 0; }
     .top__row { flex-direction: column; align-items: start; }
     .facts { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; padding-block: 1.25rem; }
-    .facts dt { letter-spacing: .25em; }
+    .facts dt { letter-spacing: .05em; }
     .top__title .display-xl { font-size: min(5.25rem, 21vw); }
     .top__title .display-l { font-size: min(2rem, 9vw); }
     .gal { padding: 0; grid-template-columns: 100%; grid-template-rows: none; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; height: 440px; gap: 0; scrollbar-width: none; }

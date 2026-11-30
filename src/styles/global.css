@@ -72,7 +72,7 @@ ul { padding: 0; list-style: none; }
 .h3 { font: 400 clamp(1.375rem, 1.8vw, 1.625rem)/1.25 var(--f-serif); }
 .italic { font-style: italic; }
 .body-l { font-size: clamp(1.0625rem, 1.4vw, 1.25rem); line-height: 1.55; }
-.label { font: 400 .8125rem/1.4 var(--f-sans); letter-spacing: .45em; text-transform: lowercase; color: var(--text-muted); }
+.label { font: 400 .8125rem/1.4 var(--f-sans); letter-spacing: .05em; text-transform: lowercase; color: var(--text-muted); }
 .nav-text { font: 400 .875rem/1.4 var(--f-sans); letter-spacing: .02em; text-transform: lowercase; }
 .caption { font: 300 .8125rem/1.5 var(--f-sans); letter-spacing: .04em; color: var(--text-muted); }
 .muted { color: var(--text-muted); }
@@ -103,7 +103,7 @@ ul { padding: 0; list-style: none; }
 @keyframes write { from { clip-path: inset(-20% 90% -20% 0); } to { clip-path: inset(-20% -5% -20% 0); } }
 .fade-late { animation: fadeUp 1.2s 1.6s var(--ease) both; }
 .settle { animation: settle 2.4s .4s var(--ease) both; }
-@keyframes settle { from { letter-spacing: .7em; } to { letter-spacing: .45em; } }
+@keyframes settle { from { letter-spacing: .2em; } to { letter-spacing: .05em; } }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: reduce) {
@@ -112,3 +112,7 @@ ul { padding: 0; list-style: none; }
 }
 .no-js .curtain { clip-path: none; }
 .no-js .curtain img { transform: none; }
+
+/* typesetting: even heading lines, no lone last words */
+h1, h2, h3, .h2, .h3 { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
